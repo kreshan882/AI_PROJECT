@@ -1,8 +1,19 @@
 Udemy Learn: https://www.udemy.com/course/applied-generative-ai-inference-to-agents-tamil/learn/lecture/52936115#overview
-    
-Key bypass commit
+    Video: 16.5 total hours
+    Review
+1) 
+2)
+3)
+4)
+5)
+6)
+7)
+8)
 
-when push time this url will nerate
+
+
+###########################################################################################
+Key bypass commit (when push time this url will nerate)
 1) https://github.com/kreshan882/AI_PROJECT/security/secret-scanning/unblock-secret/3GJkIpxB6lALOhw9Ex639iQ8TMH
 2) https://github.com/kreshan882/AI_PROJECT/security/secret-scanning/unblock-secret/3GJkIq632I2eZuvNHAXrJ97aKVJ
 Select: False positive
@@ -27,5 +38,7 @@ Select: False positive
     C:\Users\kreshan88\.cache\huggingface\hub 0.95GB
 
 
-4) 
+###########################################################################################
+
+
     
